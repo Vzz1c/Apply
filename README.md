@@ -4,8 +4,8 @@
 
 | | |
 |:---:|:---:|
-| ![空态](<img width="439" height="404" alt="demo01" src="https://github.com/user-attachments/assets/5d2f2e47-ed7d-4032-9476-60d28fb1541f" />
-) | ![磁贴与右键菜单](<img width="439" height="404" alt="demo02" src="https://github.com/user-attachments/assets/718de783-7baa-4cad-b1e5-8482b68b68c5" />
+| !<img width="439" height="404" alt="demo01" src="https://github.com/user-attachments/assets/5696255e-d2dd-4897-a40d-5d10ebf3714d" />
+ | <img width="439" height="404" alt="磁贴与右键菜单" src="https://github.com/user-attachments/assets/c0c472c7-fc4d-4682-b281-fc66705bfc9d" />
 ) |
 | 拖进来就行 | 分类、原生图标、右键菜单 |
 
