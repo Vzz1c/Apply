@@ -4,7 +4,9 @@
 
 | | |
 |:---:|:---:|
-| ![空态](demo01.png) | ![磁贴与右键菜单](demo02.png) |
+| ![空态](<img width="439" height="404" alt="demo01" src="https://github.com/user-attachments/assets/5d2f2e47-ed7d-4032-9476-60d28fb1541f" />
+) | ![磁贴与右键菜单](<img width="439" height="404" alt="demo02" src="https://github.com/user-attachments/assets/718de783-7baa-4cad-b1e5-8482b68b68c5" />
+) |
 | 拖进来就行 | 分类、原生图标、右键菜单 |
 
 ## 功能
