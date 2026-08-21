@@ -2,12 +2,11 @@
 
 一个 Windows 桌面启动器。把常用的文件、文件夹和程序拖进来分类摆好,`Alt` + `Q` 随时唤出。
 
-| | |
-|:---:|:---:|
-| !<img width="439" height="404" alt="demo01" src="https://github.com/user-attachments/assets/5696255e-d2dd-4897-a40d-5d10ebf3714d" />
- | <img width="439" height="404" alt="磁贴与右键菜单" src="https://github.com/user-attachments/assets/c0c472c7-fc4d-4682-b281-fc66705bfc9d" />
-) |
-| 拖进来就行 | 分类、原生图标、右键菜单 |
+
+<img width="439" height="404" alt="demo01" src="https://github.com/user-attachments/assets/5696255e-d2dd-4897-a40d-5d10ebf3714d" />
+<img width="439" height="404" alt="磁贴与右键菜单" src="https://github.com/user-attachments/assets/c0c472c7-fc4d-4682-b281-fc66705bfc9d" />
+
+
 
 ## 功能
 
